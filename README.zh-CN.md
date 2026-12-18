@@ -16,13 +16,11 @@
 
 **1. 安装插件**
 
-如果 npm 上仍是 0.x，先在本仓库运行 `npm ci` 和 `npm pack`，再到你的 Vite 项目中安装生成的本地包。
+在你的 Vite 项目中执行以下命令。
 
 ```sh
-npm install -D /path/to/vite-react-static-1.0.0.tgz
+npm install -D vite-react-static@^1.0.0
 ```
-
-1.0 上架 npm 后，直接运行 `npm install -D vite-react-static@^1.0.0`。
 
 **2. 在 `vite.config.ts` 注册插件**
 

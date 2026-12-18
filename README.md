@@ -16,13 +16,11 @@ If you use React Router, check its Node.js requirement too. The tested `react-ro
 
 **1. Install the plugin**
 
-If npm still lists 0.x, run `npm ci` and `npm pack` in this repository. Install the resulting tarball in your Vite project.
+Run this in your Vite project.
 
 ```sh
-npm install -D /path/to/vite-react-static-1.0.0.tgz
+npm install -D vite-react-static@^1.0.0
 ```
-
-Once 1.0 is available on npm, use `npm install -D vite-react-static@^1.0.0`.
 
 **2. Add the plugin to `vite.config.ts`**
 
