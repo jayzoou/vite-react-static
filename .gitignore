@@ -32,3 +32,6 @@ dist-ssr
 .yarn/cache
 .yarn/unplugged
 .yarn/install-state.gz
+
+.vite-react-static-*/
+/vite-react-static-*.tgz

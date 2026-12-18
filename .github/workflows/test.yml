@@ -1,0 +1,56 @@
+name: Test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22.12.0', '24']
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - if: matrix.node == '22.12.0'
+        run: npm run test:package
+      - if: matrix.node == '24'
+        run: |
+          npm run lint
+          npm audit --omit=dev --audit-level=high
+          npm run build -w single-page
+          npm run build:static -w single-page
+          npm run build -w multiple-pages
+
+  browsers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    env:
+      VRS_BROWSER: ${{ matrix.browser }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright-core install --with-deps "${{ matrix.browser }}"
+      - run: npm run test:browser
+      - if: matrix.browser == 'chromium'
+        run: VRS_PACKAGE_BROWSER=1 npm run test:package

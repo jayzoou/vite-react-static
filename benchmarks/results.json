@@ -1,0 +1,1194 @@
+{
+  "sources": {
+    "nike": [
+      "adrianhajdin/nike_landing_page",
+      "cfda8c5841b6e57f644f19aa10c4329553162a15"
+    ],
+    "bank": [
+      "adrianhajdin/project_hoobank",
+      "54887f678438f5196d692de2a42727c2332e8e38"
+    ],
+    "ui": [
+      "leoMirandaa/shadcn-landing-page",
+      "ae3716dbce5c8a26815222bb743994b5717938f1"
+    ]
+  },
+  "lighthouse": {
+    "lighthouse": "13.6.0",
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "throttlingMethod": "simulate",
+    "formFactor": "mobile"
+  },
+  "paint": {
+    "chromium": "159.0.8154.6",
+    "conditions": {
+      "latency": 80,
+      "downloadThroughput": 500000,
+      "uploadThroughput": 125000,
+      "offline": false
+    },
+    "viewport": {
+      "width": 412,
+      "height": 823
+    },
+    "deviceScaleFactor": 1.75,
+    "cpuRate": 4
+  },
+  "variants": {
+    "nike/vite": {
+      "size": {
+        "total": 3616613,
+        "html": 470,
+        "htmlGzip": 300,
+        "js": 252559,
+        "jsGzip": 78866,
+        "css": 15696,
+        "cssGzip": 4770,
+        "cssHashes": [
+          "be5ae2b32f9a"
+        ],
+        "files": 33,
+        "hasHeading": false,
+        "scriptTags": 1
+      },
+      "check": {
+        "key": "nike/vite",
+        "visual": "8921606c2ebb",
+        "live": true,
+        "reused": true,
+        "h1": "The New ArrivalNike Shoes",
+        "text": "37d1d80f373b",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 32,
+          "y": 176.375,
+          "width": 348,
+          "height": 340,
+          "top": 176.375,
+          "right": 380,
+          "bottom": 516.375,
+          "left": 32
+        },
+        "errors": [],
+        "scriptRequests": 1
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 750.7597000000001,
+          "lcp": 750.7597000000001,
+          "si": 750.7597000000001,
+          "tbt": 0,
+          "cls": 0.007360740797874437,
+          "transfer": 2232264,
+          "requests": 21,
+          "jsRequests": 1,
+          "jsBody": 78866
+        },
+        "runs": [
+          {"key":"nike/vite","round":1,"score":100,"fcp":751.3148000000001,"lcp":751.3148000000001,"si":751.3148000000001,"tbt":0,"cls":0.007360740797874437,"transfer":2232264,"requests":21,"jsRequests":1,"jsBody":78866,"warnings":[]},
+          {"key":"nike/vite","round":2,"score":100,"fcp":750.8598,"lcp":750.8598,"si":750.8598,"tbt":0,"cls":0.007360740797874437,"transfer":2232264,"requests":21,"jsRequests":1,"jsBody":78866,"warnings":[]},
+          {"key":"nike/vite","round":3,"score":100,"fcp":750.6457,"lcp":750.6457,"si":750.6457,"tbt":0,"cls":0.007360740797874437,"transfer":2232264,"requests":21,"jsRequests":1,"jsBody":78866,"warnings":[]},
+          {"key":"nike/vite","round":4,"score":100,"fcp":750.7597000000001,"lcp":750.7597000000001,"si":750.7597000000001,"tbt":0,"cls":0,"transfer":2232264,"requests":21,"jsRequests":1,"jsBody":78866,"warnings":[]},
+          {"key":"nike/vite","round":5,"score":100,"fcp":750.6143999999999,"lcp":750.6143999999999,"si":750.6143999999999,"tbt":0,"cls":0.007360740797874437,"transfer":2232264,"requests":21,"jsRequests":1,"jsBody":78866,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 516,
+          "lcp": 516,
+          "ttfb": 81,
+          "load": 384.89999997615814
+        },
+        "runs": [
+          {"key":"nike/vite","round":1,"fcp":508,"lcp":508,"tag":"SPAN","asset":"","ttfb":81,"load":384.89999997615814,"transfer":2228183,"images":12,"rasterBytes":296952,"lastResource":4817.599999964237,"js":1,"h1":true},
+          {"key":"nike/vite","round":2,"fcp":516,"lcp":516,"tag":"SPAN","asset":"","ttfb":81.29999995231628,"load":384.69999998807907,"transfer":2228183,"images":12,"rasterBytes":296952,"lastResource":4816.5,"js":1,"h1":true},
+          {"key":"nike/vite","round":3,"fcp":556,"lcp":556,"tag":"SPAN","asset":"","ttfb":81,"load":398.60000002384186,"transfer":2228183,"images":12,"rasterBytes":296952,"lastResource":4840.800000011921,"js":1,"h1":true},
+          {"key":"nike/vite","round":4,"fcp":520,"lcp":520,"tag":"SPAN","asset":"","ttfb":80.80000001192093,"load":387,"transfer":2228183,"images":12,"rasterBytes":296952,"lastResource":4821.600000023842,"js":1,"h1":true},
+          {"key":"nike/vite","round":5,"fcp":480,"lcp":480,"tag":"SPAN","asset":"","ttfb":80.89999997615814,"load":380.39999997615814,"transfer":2228183,"images":12,"rasterBytes":296952,"lastResource":4807.599999964237,"js":1,"h1":true}
+        ]
+      }
+    },
+    "nike/router": {
+      "size": {
+        "total": 3791543,
+        "html": 46748,
+        "htmlGzip": 11994,
+        "js": 379752,
+        "jsGzip": 120136,
+        "css": 15696,
+        "cssGzip": 4770,
+        "cssHashes": [
+          "be5ae2b32f9a"
+        ],
+        "files": 38,
+        "hasHeading": true,
+        "scriptTags": 7
+      },
+      "check": {
+        "key": "nike/router",
+        "visual": "8921606c2ebb",
+        "live": true,
+        "reused": true,
+        "h1": "The New ArrivalNike Shoes",
+        "text": "37d1d80f373b",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 32,
+          "y": 176.375,
+          "width": 348,
+          "height": 340,
+          "top": 176.375,
+          "right": 380,
+          "bottom": 516.375,
+          "left": 32
+        },
+        "errors": [],
+        "scriptRequests": 5
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 751.1455000000001,
+          "lcp": 751.1455000000001,
+          "si": 751.1455000000001,
+          "tbt": 0,
+          "cls": 0.007360740797874437,
+          "transfer": 2286050,
+          "requests": 25,
+          "jsRequests": 5,
+          "jsBody": 120136
+        },
+        "runs": [
+          {"key":"nike/router","round":1,"score":100,"fcp":751.4099000000001,"lcp":751.4099000000001,"si":751.4099000000001,"tbt":0,"cls":0.007360740797874437,"transfer":2286050,"requests":25,"jsRequests":5,"jsBody":120136,"warnings":[]},
+          {"key":"nike/router","round":2,"score":100,"fcp":750.9504999999999,"lcp":750.9504999999999,"si":750.9504999999999,"tbt":0,"cls":0.007360740797874437,"transfer":2286050,"requests":25,"jsRequests":5,"jsBody":120136,"warnings":[]},
+          {"key":"nike/router","round":3,"score":100,"fcp":751.1234999999999,"lcp":751.1234999999999,"si":751.1234999999999,"tbt":0,"cls":0.007360740797874437,"transfer":2286050,"requests":25,"jsRequests":5,"jsBody":120136,"warnings":[]},
+          {"key":"nike/router","round":4,"score":100,"fcp":751.1455000000001,"lcp":751.1455000000001,"si":751.1455000000001,"tbt":0,"cls":0.007360740797874437,"transfer":2286050,"requests":25,"jsRequests":5,"jsBody":120136,"warnings":[]},
+          {"key":"nike/router","round":5,"score":100,"fcp":751.1890000000001,"lcp":751.1890000000001,"si":751.1890000000001,"tbt":0,"cls":0.007360740797874437,"transfer":2286050,"requests":25,"jsRequests":5,"jsBody":120136,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 324,
+          "lcp": 324,
+          "ttfb": 80.80000001192093,
+          "load": 4755.099999964237
+        },
+        "runs": [
+          {"key":"nike/router","round":1,"fcp":312,"lcp":312,"tag":"SPAN","asset":"","ttfb":80.70000004768372,"load":4760.200000047684,"transfer":2281147,"images":12,"rasterBytes":296952,"lastResource":4879.200000047684,"js":5,"h1":true},
+          {"key":"nike/router","round":2,"fcp":324,"lcp":324,"tag":"SPAN","asset":"","ttfb":80.80000001192093,"load":4751.800000011921,"transfer":2281147,"images":12,"rasterBytes":296952,"lastResource":4868.800000011921,"js":5,"h1":true},
+          {"key":"nike/router","round":3,"fcp":328,"lcp":328,"tag":"SPAN","asset":"","ttfb":81,"load":4755.099999964237,"transfer":2281147,"images":12,"rasterBytes":296952,"lastResource":4875.099999964237,"js":5,"h1":true},
+          {"key":"nike/router","round":4,"fcp":328,"lcp":328,"tag":"SPAN","asset":"","ttfb":81.30000001192093,"load":4757.199999988079,"transfer":2281147,"images":12,"rasterBytes":296952,"lastResource":4878.5,"js":5,"h1":true},
+          {"key":"nike/router","round":5,"fcp":304,"lcp":304,"tag":"SPAN","asset":"","ttfb":80.70000004768372,"load":4749,"transfer":2281147,"images":12,"rasterBytes":296952,"lastResource":4868.100000023842,"js":5,"h1":true}
+        ]
+      }
+    },
+    "nike/hydrate": {
+      "size": {
+        "total": 3661345,
+        "html": 44485,
+        "htmlGzip": 10928,
+        "js": 253276,
+        "jsGzip": 79098,
+        "css": 15696,
+        "cssGzip": 4770,
+        "cssHashes": [
+          "be5ae2b32f9a"
+        ],
+        "files": 33,
+        "hasHeading": true,
+        "scriptTags": 1
+      },
+      "check": {
+        "key": "nike/hydrate",
+        "visual": "8921606c2ebb",
+        "live": true,
+        "reused": true,
+        "h1": "The New ArrivalNike Shoes",
+        "text": "37d1d80f373b",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 32,
+          "y": 176.375,
+          "width": 348,
+          "height": 340,
+          "top": 176.375,
+          "right": 380,
+          "bottom": 516.375,
+          "left": 32
+        },
+        "errors": [],
+        "scriptRequests": 1
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 751.1085,
+          "lcp": 751.1085,
+          "si": 751.1085,
+          "tbt": 0,
+          "cls": 0.007360740797874437,
+          "transfer": 2243126,
+          "requests": 21,
+          "jsRequests": 1,
+          "jsBody": 79098
+        },
+        "runs": [
+          {"key":"nike/hydrate","round":1,"score":100,"fcp":751.2357999999999,"lcp":751.2357999999999,"si":751.2357999999999,"tbt":0,"cls":0.007360740797874437,"transfer":2243126,"requests":21,"jsRequests":1,"jsBody":79098,"warnings":[]},
+          {"key":"nike/hydrate","round":2,"score":100,"fcp":759.0802000000001,"lcp":759.0802000000001,"si":759.0802000000001,"tbt":0,"cls":0.007360740797874437,"transfer":2243126,"requests":21,"jsRequests":1,"jsBody":79098,"warnings":[]},
+          {"key":"nike/hydrate","round":3,"score":100,"fcp":751.1085,"lcp":751.1085,"si":751.1085,"tbt":0,"cls":0.007360740797874437,"transfer":2243126,"requests":21,"jsRequests":1,"jsBody":79098,"warnings":[]},
+          {"key":"nike/hydrate","round":4,"score":100,"fcp":750.8855000000001,"lcp":750.8855000000001,"si":750.8855000000001,"tbt":0,"cls":0.007360740797874437,"transfer":2243126,"requests":21,"jsRequests":1,"jsBody":79098,"warnings":[]},
+          {"key":"nike/hydrate","round":5,"score":100,"fcp":750.683,"lcp":750.683,"si":750.683,"tbt":0,"cls":0.007360740797874437,"transfer":2243126,"requests":21,"jsRequests":1,"jsBody":79098,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 296,
+          "lcp": 296,
+          "ttfb": 80.60000002384186,
+          "load": 4663.5
+        },
+        "runs": [
+          {"key":"nike/hydrate","round":1,"fcp":292,"lcp":292,"tag":"SPAN","asset":"","ttfb":80.5,"load":4658.299999952316,"transfer":2239043,"images":12,"rasterBytes":296952,"lastResource":4774.799999952316,"js":1,"h1":true},
+          {"key":"nike/hydrate","round":2,"fcp":296,"lcp":296,"tag":"SPAN","asset":"","ttfb":80.60000002384186,"load":4663.300000011921,"transfer":2239043,"images":12,"rasterBytes":296952,"lastResource":4782.800000011921,"js":1,"h1":true},
+          {"key":"nike/hydrate","round":3,"fcp":308,"lcp":308,"tag":"SPAN","asset":"","ttfb":80.89999997615814,"load":4666.5,"transfer":2239043,"images":12,"rasterBytes":296952,"lastResource":4785.099999964237,"js":1,"h1":true},
+          {"key":"nike/hydrate","round":4,"fcp":300,"lcp":300,"tag":"SPAN","asset":"","ttfb":81,"load":4666.5,"transfer":2239043,"images":12,"rasterBytes":296952,"lastResource":4786.399999976158,"js":1,"h1":true},
+          {"key":"nike/hydrate","round":5,"fcp":288,"lcp":288,"tag":"SPAN","asset":"","ttfb":80.60000002384186,"load":4663.5,"transfer":2239043,"images":12,"rasterBytes":296952,"lastResource":4782.600000023842,"js":1,"h1":true}
+        ]
+      }
+    },
+    "nike/zero": {
+      "size": {
+        "total": 3407985,
+        "html": 44401,
+        "htmlGzip": 10889,
+        "js": 0,
+        "jsGzip": 0,
+        "css": 15696,
+        "cssGzip": 4770,
+        "cssHashes": [
+          "be5ae2b32f9a"
+        ],
+        "files": 32,
+        "hasHeading": true,
+        "scriptTags": 0
+      },
+      "check": {
+        "key": "nike/zero",
+        "visual": "8921606c2ebb",
+        "live": false,
+        "reused": true,
+        "h1": "The New ArrivalNike Shoes",
+        "text": "37d1d80f373b",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 32,
+          "y": 176.375,
+          "width": 348,
+          "height": 340,
+          "top": 176.375,
+          "right": 380,
+          "bottom": 516.375,
+          "left": 32
+        },
+        "errors": [],
+        "scriptRequests": 0
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 758.7189000000001,
+          "lcp": 758.7189000000001,
+          "si": 758.7189000000001,
+          "tbt": 0,
+          "cls": 0,
+          "transfer": 2163783,
+          "requests": 20,
+          "jsRequests": 0,
+          "jsBody": 0
+        },
+        "runs": [
+          {"key":"nike/zero","round":1,"score":100,"fcp":758.8970999999999,"lcp":758.8970999999999,"si":758.8970999999999,"tbt":0,"cls":0.007360740797874437,"transfer":2163783,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"nike/zero","round":2,"score":100,"fcp":750.7885000000001,"lcp":750.7885000000001,"si":750.7885000000001,"tbt":0,"cls":0,"transfer":2163783,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"nike/zero","round":3,"score":100,"fcp":757.8411000000001,"lcp":757.8411000000001,"si":757.8411000000001,"tbt":0,"cls":0,"transfer":2163783,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"nike/zero","round":4,"score":100,"fcp":758.7189000000001,"lcp":758.7189000000001,"si":758.7189000000001,"tbt":0,"cls":0,"transfer":2163783,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"nike/zero","round":5,"score":100,"fcp":759.0446999999999,"lcp":759.0446999999999,"si":759.0446999999999,"tbt":0,"cls":0.007360740797874437,"transfer":2163783,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 292,
+          "lcp": 292,
+          "ttfb": 80.90000003576279,
+          "load": 4502.400000035763
+        },
+        "runs": [
+          {"key":"nike/zero","round":1,"fcp":280,"lcp":280,"tag":"SPAN","asset":"","ttfb":80.70000004768372,"load":4507.100000023842,"transfer":2159906,"images":12,"rasterBytes":296952,"lastResource":4626.600000023842,"js":0,"h1":true},
+          {"key":"nike/zero","round":2,"fcp":292,"lcp":292,"tag":"SPAN","asset":"","ttfb":81,"load":4502.300000011921,"transfer":2159906,"images":12,"rasterBytes":296952,"lastResource":4621.600000023842,"js":0,"h1":true},
+          {"key":"nike/zero","round":3,"fcp":324,"lcp":324,"tag":"SPAN","asset":"","ttfb":80.90000003576279,"load":4507.300000011921,"transfer":2159906,"images":12,"rasterBytes":296952,"lastResource":4626.300000011921,"js":0,"h1":true},
+          {"key":"nike/zero","round":4,"fcp":296,"lcp":296,"tag":"SPAN","asset":"","ttfb":81.19999998807907,"load":4502.300000011921,"transfer":2159906,"images":12,"rasterBytes":296952,"lastResource":4619.899999976158,"js":0,"h1":true},
+          {"key":"nike/zero","round":5,"fcp":276,"lcp":276,"tag":"SPAN","asset":"","ttfb":80.5,"load":4502.400000035763,"transfer":2159906,"images":12,"rasterBytes":296952,"lastResource":4619,"js":0,"h1":true}
+        ]
+      }
+    },
+    "nike/router-static": {
+      "size": {
+        "total": 3789112,
+        "html": 44353,
+        "htmlGzip": 10858,
+        "js": 379716,
+        "jsGzip": 120152,
+        "css": 15696,
+        "cssGzip": 4770,
+        "cssHashes": [
+          "be5ae2b32f9a"
+        ],
+        "files": 38,
+        "hasHeading": true,
+        "scriptTags": 0
+      },
+      "check": {
+        "key": "nike/router-static",
+        "visual": "8921606c2ebb",
+        "live": false,
+        "reused": true,
+        "h1": "The New ArrivalNike Shoes",
+        "text": "37d1d80f373b",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 32,
+          "y": 176.375,
+          "width": 348,
+          "height": 340,
+          "top": 176.375,
+          "right": 380,
+          "bottom": 516.375,
+          "left": 32
+        },
+        "errors": [],
+        "scriptRequests": 0
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 750.8361,
+          "lcp": 750.8361,
+          "si": 750.8361,
+          "tbt": 0,
+          "cls": 0,
+          "transfer": 2163752,
+          "requests": 20,
+          "jsRequests": 0,
+          "jsBody": 0
+        },
+        "runs": [
+          {"key":"nike/router-static","round":1,"score":100,"fcp":750.6247000000001,"lcp":750.6247000000001,"si":750.6247000000001,"tbt":0,"cls":0,"transfer":2163752,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"nike/router-static","round":2,"score":100,"fcp":750.8361,"lcp":750.8361,"si":750.8361,"tbt":0,"cls":0,"transfer":2163752,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"nike/router-static","round":3,"score":100,"fcp":750.9829,"lcp":750.9829,"si":750.9829,"tbt":0,"cls":0,"transfer":2163752,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"nike/router-static","round":4,"score":100,"fcp":757.6111000000001,"lcp":757.6111000000001,"si":757.6111000000001,"tbt":0,"cls":0,"transfer":2163752,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"nike/router-static","round":5,"score":100,"fcp":750.6483000000001,"lcp":750.6483000000001,"si":750.6483000000001,"tbt":0,"cls":0,"transfer":2163752,"requests":20,"jsRequests":0,"jsBody":0,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 304,
+          "lcp": 304,
+          "ttfb": 80.80000001192093,
+          "load": 4504.100000023842
+        },
+        "runs": [
+          {"key":"nike/router-static","round":1,"fcp":312,"lcp":312,"tag":"SPAN","asset":"","ttfb":81.09999996423721,"load":4503.699999988079,"transfer":2159875,"images":12,"rasterBytes":296952,"lastResource":4620.599999964237,"js":0,"h1":true},
+          {"key":"nike/router-static","round":2,"fcp":304,"lcp":304,"tag":"SPAN","asset":"","ttfb":80.60000002384186,"load":4504.100000023842,"transfer":2159875,"images":12,"rasterBytes":296952,"lastResource":4621.399999976158,"js":0,"h1":true},
+          {"key":"nike/router-static","round":3,"fcp":308,"lcp":308,"tag":"SPAN","asset":"","ttfb":80.80000001192093,"load":4505.100000023842,"transfer":2159875,"images":12,"rasterBytes":296952,"lastResource":4626.100000023842,"js":0,"h1":true},
+          {"key":"nike/router-static","round":4,"fcp":304,"lcp":304,"tag":"SPAN","asset":"","ttfb":80.80000001192093,"load":4514.300000011921,"transfer":2159875,"images":12,"rasterBytes":296952,"lastResource":4634.600000023842,"js":0,"h1":true},
+          {"key":"nike/router-static","round":5,"fcp":300,"lcp":300,"tag":"SPAN","asset":"","ttfb":80.5,"load":4503,"transfer":2159875,"images":12,"rasterBytes":296952,"lastResource":4621.5,"js":0,"h1":true}
+        ]
+      }
+    },
+    "bank/vite": {
+      "size": {
+        "total": 2697708,
+        "html": 507,
+        "htmlGzip": 319,
+        "js": 252991,
+        "jsGzip": 78781,
+        "css": 12400,
+        "cssGzip": 3815,
+        "cssHashes": [
+          "7e7c0a266117"
+        ],
+        "files": 25,
+        "hasHeading": false,
+        "scriptTags": 1
+      },
+      "check": {
+        "key": "bank/vite",
+        "visual": "da0706894fd7",
+        "live": true,
+        "reused": true,
+        "h1": "The Next  Generation ",
+        "text": "93ea822c7e19",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 24,
+          "y": 185.59375,
+          "width": 364,
+          "height": 150,
+          "top": 185.59375,
+          "right": 388,
+          "bottom": 335.59375,
+          "left": 24
+        },
+        "errors": [],
+        "scriptRequests": 1
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 750.4635000000001,
+          "lcp": 1800.4635000000003,
+          "si": 750.4635000000001,
+          "tbt": 0,
+          "cls": 0.00009768860336575905,
+          "transfer": 2444556,
+          "requests": 20,
+          "jsRequests": 1,
+          "jsBody": 78781
+        },
+        "runs": [
+          {"key":"bank/vite","round":1,"score":100,"fcp":750.4635000000001,"lcp":1800.4635000000003,"si":750.4635000000001,"tbt":0,"cls":0,"transfer":2444556,"requests":20,"jsRequests":1,"jsBody":78781,"warnings":[]},
+          {"key":"bank/vite","round":2,"score":100,"fcp":750.4543000000001,"lcp":1800.4543,"si":750.4543000000001,"tbt":0,"cls":0.00009768860336575905,"transfer":2444556,"requests":20,"jsRequests":1,"jsBody":78781,"warnings":[]},
+          {"key":"bank/vite","round":3,"score":100,"fcp":750.4528,"lcp":1800.4528,"si":750.4528,"tbt":0,"cls":0.00009768860336575905,"transfer":2444556,"requests":20,"jsRequests":1,"jsBody":78781,"warnings":[]},
+          {"key":"bank/vite","round":4,"score":100,"fcp":750.4772,"lcp":1800.4771999999998,"si":750.4772,"tbt":0,"cls":0,"transfer":2444556,"requests":20,"jsRequests":1,"jsBody":78781,"warnings":[]},
+          {"key":"bank/vite","round":5,"score":100,"fcp":750.7230999999999,"lcp":1800.7230999999997,"si":750.7230999999999,"tbt":0,"cls":0.00009768860336575905,"transfer":2444556,"requests":20,"jsRequests":1,"jsBody":78781,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 520,
+          "lcp": 5244,
+          "ttfb": 80.69999998807907,
+          "load": 383.60000002384186
+        },
+        "runs": [
+          {"key":"bank/vite","round":1,"fcp":496,"lcp":5240,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.5,"load":376.10000002384186,"transfer":2440842,"images":14,"rasterBytes":2318237,"lastResource":5222,"js":1,"h1":true},
+          {"key":"bank/vite","round":2,"fcp":484,"lcp":5244,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.5,"load":375,"transfer":2440842,"images":14,"rasterBytes":2318237,"lastResource":5225.199999988079,"js":1,"h1":true},
+          {"key":"bank/vite","round":3,"fcp":540,"lcp":5244,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.69999998807907,"load":388.19999998807907,"transfer":2440842,"images":14,"rasterBytes":2318237,"lastResource":5235.599999964237,"js":1,"h1":true},
+          {"key":"bank/vite","round":4,"fcp":540,"lcp":5256,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":81.19999998807907,"load":383.60000002384186,"transfer":2440842,"images":14,"rasterBytes":2318237,"lastResource":5237.600000023842,"js":1,"h1":true},
+          {"key":"bank/vite","round":5,"fcp":520,"lcp":5256,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":81,"load":384.30000001192093,"transfer":2440842,"images":14,"rasterBytes":2318237,"lastResource":5234.900000035763,"js":1,"h1":true}
+        ]
+      }
+    },
+    "bank/router": {
+      "size": {
+        "total": 2869123,
+        "html": 43245,
+        "htmlGzip": 11084,
+        "js": 380209,
+        "jsGzip": 120036,
+        "css": 12400,
+        "cssGzip": 3815,
+        "cssHashes": [
+          "7e7c0a266117"
+        ],
+        "files": 30,
+        "hasHeading": true,
+        "scriptTags": 7
+      },
+      "check": {
+        "key": "bank/router",
+        "visual": "da0706894fd7",
+        "live": true,
+        "reused": true,
+        "h1": "The Next  Generation ",
+        "text": "93ea822c7e19",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 24,
+          "y": 185.59375,
+          "width": 364,
+          "height": 150,
+          "top": 185.59375,
+          "right": 388,
+          "bottom": 335.59375,
+          "left": 24
+        },
+        "errors": [],
+        "scriptRequests": 5
+      },
+      "lighthouse": {
+        "median": {
+          "score": 97,
+          "fcp": 750.7775999999999,
+          "lcp": 2550.7776000000003,
+          "si": 750.7775999999999,
+          "tbt": 0,
+          "cls": 0.00009768860336575905,
+          "transfer": 2497398,
+          "requests": 24,
+          "jsRequests": 5,
+          "jsBody": 120036
+        },
+        "runs": [
+          {"key":"bank/router","round":1,"score":97,"fcp":750.9395999999999,"lcp":2550.9395999999997,"si":750.9395999999999,"tbt":0,"cls":0.00009768860336575905,"transfer":2497398,"requests":24,"jsRequests":5,"jsBody":120036,"warnings":[]},
+          {"key":"bank/router","round":2,"score":97,"fcp":750.7924,"lcp":2550.7924000000003,"si":750.7924,"tbt":0,"cls":0.00009768860336575905,"transfer":2497398,"requests":24,"jsRequests":5,"jsBody":120036,"warnings":[]},
+          {"key":"bank/router","round":3,"score":97,"fcp":750.7775999999999,"lcp":2550.7776000000003,"si":750.7775999999999,"tbt":0,"cls":0.00009768860336575905,"transfer":2497398,"requests":24,"jsRequests":5,"jsBody":120036,"warnings":[]},
+          {"key":"bank/router","round":4,"score":97,"fcp":750.4478999999999,"lcp":2550.4479,"si":750.4478999999999,"tbt":0,"cls":0.00009768860336575905,"transfer":2497398,"requests":24,"jsRequests":5,"jsBody":120036,"warnings":[]},
+          {"key":"bank/router","round":5,"score":97,"fcp":750.549,"lcp":2550.549,"si":750.549,"tbt":0,"cls":0.00009768860336575905,"transfer":2497398,"requests":24,"jsRequests":5,"jsBody":120036,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 320,
+          "lcp": 5200,
+          "ttfb": 80.60000002384186,
+          "load": 5189.199999988079
+        },
+        "runs": [
+          {"key":"bank/router","round":1,"fcp":344,"lcp":5200,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.90000003576279,"load":5190.800000011921,"transfer":2492862,"images":14,"rasterBytes":2318237,"lastResource":5280.199999988079,"js":5,"h1":true},
+          {"key":"bank/router","round":2,"fcp":300,"lcp":5192,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.5,"load":5185.299999952316,"transfer":2492862,"images":14,"rasterBytes":2318237,"lastResource":5272.699999988079,"js":5,"h1":true},
+          {"key":"bank/router","round":3,"fcp":312,"lcp":5196,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.60000002384186,"load":5189.199999988079,"transfer":2492862,"images":14,"rasterBytes":2318237,"lastResource":5278.800000011921,"js":5,"h1":true},
+          {"key":"bank/router","round":4,"fcp":320,"lcp":5200,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.60000002384186,"load":5189.100000023842,"transfer":2492862,"images":14,"rasterBytes":2318237,"lastResource":5277.800000011921,"js":5,"h1":true},
+          {"key":"bank/router","round":5,"fcp":324,"lcp":5200,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.80000001192093,"load":5190.699999988079,"transfer":2492862,"images":14,"rasterBytes":2318237,"lastResource":5281.300000011921,"js":5,"h1":true}
+        ]
+      }
+    },
+    "bank/hydrate": {
+      "size": {
+        "total": 2738904,
+        "html": 40988,
+        "htmlGzip": 10026,
+        "js": 253706,
+        "jsGzip": 79007,
+        "css": 12400,
+        "cssGzip": 3815,
+        "cssHashes": [
+          "7e7c0a266117"
+        ],
+        "files": 25,
+        "hasHeading": true,
+        "scriptTags": 1
+      },
+      "check": {
+        "key": "bank/hydrate",
+        "visual": "da0706894fd7",
+        "live": true,
+        "reused": true,
+        "h1": "The Next  Generation ",
+        "text": "93ea822c7e19",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 24,
+          "y": 185.59375,
+          "width": 364,
+          "height": 150,
+          "top": 185.59375,
+          "right": 388,
+          "bottom": 335.59375,
+          "left": 24
+        },
+        "errors": [],
+        "scriptRequests": 1
+      },
+      "lighthouse": {
+        "median": {
+          "score": 97,
+          "fcp": 750.7526,
+          "lcp": 2625.6852,
+          "si": 750.7526,
+          "tbt": 0,
+          "cls": 0.00009768860336575905,
+          "transfer": 2454491,
+          "requests": 20,
+          "jsRequests": 1,
+          "jsBody": 79007
+        },
+        "runs": [
+          {"key":"bank/hydrate","round":1,"score":97,"fcp":750.6851999999999,"lcp":2625.6852,"si":750.6851999999999,"tbt":0,"cls":0.00009768860336575905,"transfer":2454491,"requests":20,"jsRequests":1,"jsBody":79007,"warnings":[]},
+          {"key":"bank/hydrate","round":2,"score":97,"fcp":761.5216,"lcp":2625.5216,"si":761.5216,"tbt":0,"cls":0.00009768860336575905,"transfer":2454491,"requests":20,"jsRequests":1,"jsBody":79007,"warnings":[]},
+          {"key":"bank/hydrate","round":3,"score":97,"fcp":757.5451,"lcp":2625.5451000000003,"si":757.5451,"tbt":0,"cls":0.00009768860336575905,"transfer":2454491,"requests":20,"jsRequests":1,"jsBody":79007,"warnings":[]},
+          {"key":"bank/hydrate","round":4,"score":97,"fcp":750.7526,"lcp":2625.7526,"si":750.7526,"tbt":0,"cls":0.00009768860336575905,"transfer":2454491,"requests":20,"jsRequests":1,"jsBody":79007,"warnings":[]},
+          {"key":"bank/hydrate","round":5,"score":97,"fcp":750.7374,"lcp":2625.7374,"si":750.7374,"tbt":0,"cls":0.00009768860336575905,"transfer":2454491,"requests":20,"jsRequests":1,"jsBody":79007,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 300,
+          "lcp": 5104,
+          "ttfb": 80.70000004768372,
+          "load": 5096.599999964237
+        },
+        "runs": [
+          {"key":"bank/hydrate","round":1,"fcp":300,"lcp":5108,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.70000004768372,"load":5097.100000023842,"transfer":2450775,"images":14,"rasterBytes":2318237,"lastResource":5186.900000035763,"js":1,"h1":true},
+          {"key":"bank/hydrate","round":2,"fcp":284,"lcp":5100,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.60000002384186,"load":5093,"transfer":2450775,"images":14,"rasterBytes":2318237,"lastResource":5179.699999988079,"js":1,"h1":true},
+          {"key":"bank/hydrate","round":3,"fcp":300,"lcp":5104,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.5,"load":5095.300000011921,"transfer":2450775,"images":14,"rasterBytes":2318237,"lastResource":5182.600000023842,"js":1,"h1":true},
+          {"key":"bank/hydrate","round":4,"fcp":308,"lcp":5108,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.89999997615814,"load":5096.599999964237,"transfer":2450775,"images":14,"rasterBytes":2318237,"lastResource":5183.699999988079,"js":1,"h1":true},
+          {"key":"bank/hydrate","round":5,"fcp":304,"lcp":5104,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":81,"load":5097.599999964237,"transfer":2450775,"images":14,"rasterBytes":2318237,"lastResource":5185.299999952316,"js":1,"h1":true}
+        ]
+      }
+    },
+    "bank/zero": {
+      "size": {
+        "total": 2485114,
+        "html": 40904,
+        "htmlGzip": 9982,
+        "js": 0,
+        "jsGzip": 0,
+        "css": 12400,
+        "cssGzip": 3815,
+        "cssHashes": [
+          "7e7c0a266117"
+        ],
+        "files": 24,
+        "hasHeading": true,
+        "scriptTags": 0
+      },
+      "check": {
+        "key": "bank/zero",
+        "visual": "da0706894fd7",
+        "live": false,
+        "reused": true,
+        "h1": "The Next  Generation ",
+        "text": "93ea822c7e19",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 24,
+          "y": 185.59375,
+          "width": 364,
+          "height": 150,
+          "top": 185.59375,
+          "right": 388,
+          "bottom": 335.59375,
+          "left": 24
+        },
+        "errors": [],
+        "scriptRequests": 0
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 757.4599000000001,
+          "lcp": 1200.68985,
+          "si": 757.4599000000001,
+          "tbt": 0,
+          "cls": 0.00009768860336575905,
+          "transfer": 2375233,
+          "requests": 19,
+          "jsRequests": 0,
+          "jsBody": 0
+        },
+        "runs": [
+          {"key":"bank/zero","round":1,"score":100,"fcp":759.6261999999999,"lcp":1200.9393,"si":759.6261999999999,"tbt":0,"cls":0.00009768860336575905,"transfer":2375233,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"bank/zero","round":2,"score":100,"fcp":757.4599000000001,"lcp":1200.68985,"si":757.4599000000001,"tbt":0,"cls":0.00009768860336575905,"transfer":2375233,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"bank/zero","round":3,"score":100,"fcp":757.5139999999999,"lcp":1200.771,"si":757.5139999999999,"tbt":0,"cls":0.00009768860336575905,"transfer":2375233,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"bank/zero","round":4,"score":100,"fcp":757.4443000000001,"lcp":1200.6664500000002,"si":757.4443000000001,"tbt":0,"cls":0.00009768860336575905,"transfer":2375233,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"bank/zero","round":5,"score":100,"fcp":756.415,"lcp":1200.6225,"si":756.415,"tbt":0,"cls":0.00009768860336575905,"transfer":2375233,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 300,
+          "lcp": 4948,
+          "ttfb": 80.69999998807907,
+          "load": 4938.199999988079
+        },
+        "runs": [
+          {"key":"bank/zero","round":1,"fcp":324,"lcp":4948,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.69999998807907,"load":4938.199999988079,"transfer":2371724,"images":14,"rasterBytes":2318237,"lastResource":5026.199999988079,"js":0,"h1":true},
+          {"key":"bank/zero","round":2,"fcp":292,"lcp":4948,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.39999997615814,"load":4938.5,"transfer":2371724,"images":14,"rasterBytes":2318237,"lastResource":5029.699999988079,"js":0,"h1":true},
+          {"key":"bank/zero","round":3,"fcp":308,"lcp":4952,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":81.69999998807907,"load":4938.900000035763,"transfer":2371724,"images":14,"rasterBytes":2318237,"lastResource":5028.300000011921,"js":0,"h1":true},
+          {"key":"bank/zero","round":4,"fcp":300,"lcp":4944,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.89999997615814,"load":4936.699999988079,"transfer":2371724,"images":14,"rasterBytes":2318237,"lastResource":5024.399999976158,"js":0,"h1":true},
+          {"key":"bank/zero","round":5,"fcp":288,"lcp":4944,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.5,"load":4938,"transfer":2371724,"images":14,"rasterBytes":2318237,"lastResource":5025.699999988079,"js":0,"h1":true}
+        ]
+      }
+    },
+    "bank/router-static": {
+      "size": {
+        "total": 2866692,
+        "html": 40850,
+        "htmlGzip": 9952,
+        "js": 380173,
+        "jsGzip": 120054,
+        "css": 12400,
+        "cssGzip": 3815,
+        "cssHashes": [
+          "7e7c0a266117"
+        ],
+        "files": 30,
+        "hasHeading": true,
+        "scriptTags": 0
+      },
+      "check": {
+        "key": "bank/router-static",
+        "visual": "da0706894fd7",
+        "live": false,
+        "reused": true,
+        "h1": "The Next  Generation ",
+        "text": "93ea822c7e19",
+        "theme": "",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 24,
+          "y": 185.59375,
+          "width": 364,
+          "height": 150,
+          "top": 185.59375,
+          "right": 388,
+          "bottom": 335.59375,
+          "left": 24
+        },
+        "errors": [],
+        "scriptRequests": 0
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 756.3638000000001,
+          "lcp": 1200.5787,
+          "si": 756.3638000000001,
+          "tbt": 0,
+          "cls": 0.00009768860336575905,
+          "transfer": 2375203,
+          "requests": 19,
+          "jsRequests": 0,
+          "jsBody": 0
+        },
+        "runs": [
+          {"key":"bank/router-static","round":1,"score":100,"fcp":756.356,"lcp":1200.534,"si":756.356,"tbt":0,"cls":0.00009768860336575905,"transfer":2375203,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"bank/router-static","round":2,"score":100,"fcp":756.4584,"lcp":1200.6876,"si":756.4584,"tbt":0,"cls":0.00009768860336575905,"transfer":2375203,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"bank/router-static","round":3,"score":100,"fcp":750.3858,"lcp":1200.5787,"si":750.3858,"tbt":0,"cls":0.00009768860336575905,"transfer":2375203,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"bank/router-static","round":4,"score":100,"fcp":756.3638000000001,"lcp":1200.5457000000001,"si":756.3638000000001,"tbt":0,"cls":0.00009768860336575905,"transfer":2375203,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"bank/router-static","round":5,"score":100,"fcp":757.6572000000001,"lcp":1200.9858000000002,"si":757.6572000000001,"tbt":0,"cls":0.00009768860336575905,"transfer":2375203,"requests":19,"jsRequests":0,"jsBody":0,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 300,
+          "lcp": 4944,
+          "ttfb": 80.80000001192093,
+          "load": 4938.600000023842
+        },
+        "runs": [
+          {"key":"bank/router-static","round":1,"fcp":300,"lcp":4944,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.90000003576279,"load":4938.600000023842,"transfer":2371694,"images":14,"rasterBytes":2318237,"lastResource":5025.600000023842,"js":0,"h1":true},
+          {"key":"bank/router-static","round":2,"fcp":288,"lcp":4940,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.59999996423721,"load":4932.5,"transfer":2371694,"images":14,"rasterBytes":2318237,"lastResource":5020.699999988079,"js":0,"h1":true},
+          {"key":"bank/router-static","round":3,"fcp":312,"lcp":4952,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":81.10000002384186,"load":4942,"transfer":2371694,"images":14,"rasterBytes":2318237,"lastResource":5037,"js":0,"h1":true},
+          {"key":"bank/router-static","round":4,"fcp":340,"lcp":4956,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.80000001192093,"load":4942.600000023842,"transfer":2371694,"images":14,"rasterBytes":2318237,"lastResource":5029.400000035763,"js":0,"h1":true},
+          {"key":"bank/router-static","round":5,"fcp":296,"lcp":4940,"tag":"IMG","asset":"robot-BlYcY9VY.png","ttfb":80.5,"load":4932.299999952316,"transfer":2371694,"images":14,"rasterBytes":2318237,"lastResource":5020.099999964237,"js":0,"h1":true}
+        ]
+      }
+    },
+    "ui/vite": {
+      "size": {
+        "total": 765224,
+        "html": 1938,
+        "htmlGzip": 633,
+        "js": 489463,
+        "jsGzip": 159351,
+        "css": 31637,
+        "cssGzip": 6824,
+        "cssHashes": [
+          "ac14fc3c511d"
+        ],
+        "files": 16,
+        "hasHeading": false,
+        "scriptTags": 1
+      },
+      "check": {
+        "key": "ui/vite",
+        "visual": "2743766e4164",
+        "live": true,
+        "reused": true,
+        "h1": "Shadcn landing page",
+        "text": "dab6e86d67f1",
+        "theme": "dark",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 34.34375,
+          "y": 133,
+          "width": 343.296875,
+          "height": 104,
+          "top": 133,
+          "right": 377.640625,
+          "bottom": 237,
+          "left": 34.34375
+        },
+        "errors": [],
+        "scriptRequests": 1
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 750.5527,
+          "lcp": 750.5527,
+          "si": 1007.1359099928903,
+          "tbt": 14,
+          "cls": 0,
+          "transfer": 410228,
+          "requests": 15,
+          "jsRequests": 1,
+          "jsBody": 159351
+        },
+        "runs": [
+          {"key":"ui/vite","round":1,"score":100,"fcp":750.4755,"lcp":750.4755,"si":992.0347199800729,"tbt":10,"cls":0,"transfer":410228,"requests":15,"jsRequests":1,"jsBody":159351,"warnings":[]},
+          {"key":"ui/vite","round":2,"score":100,"fcp":750.4367,"lcp":750.4367,"si":1011.5051919980572,"tbt":9,"cls":0,"transfer":410228,"requests":15,"jsRequests":1,"jsBody":159351,"warnings":[]},
+          {"key":"ui/vite","round":3,"score":100,"fcp":750.5527,"lcp":750.5527,"si":1007.1359099928903,"tbt":14,"cls":0,"transfer":410228,"requests":15,"jsRequests":1,"jsBody":159351,"warnings":[]},
+          {"key":"ui/vite","round":4,"score":100,"fcp":750.8902,"lcp":750.8902,"si":1001.6291080171632,"tbt":19,"cls":0,"transfer":410228,"requests":15,"jsRequests":1,"jsBody":159351,"warnings":[]},
+          {"key":"ui/vite","round":5,"score":100,"fcp":750.7226,"lcp":750.7226,"si":1008.3282100171232,"tbt":14,"cls":0,"transfer":410228,"requests":15,"jsRequests":1,"jsBody":159351,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 720,
+          "lcp": 720,
+          "ttfb": 80.69999998807907,
+          "load": 564.5
+        },
+        "runs": [
+          {"key":"ui/vite","round":1,"fcp":704,"lcp":704,"tag":"MAIN","asset":"","ttfb":80.5,"load":561.3000000119209,"transfer":407497,"images":11,"rasterBytes":234827,"lastResource":1270.699999988079,"js":1,"h1":true},
+          {"key":"ui/vite","round":2,"fcp":720,"lcp":720,"tag":"MAIN","asset":"","ttfb":80.80000001192093,"load":564.5,"transfer":407497,"images":11,"rasterBytes":234827,"lastResource":1281.699999988079,"js":1,"h1":true},
+          {"key":"ui/vite","round":3,"fcp":724,"lcp":724,"tag":"MAIN","asset":"","ttfb":80.69999998807907,"load":565.5,"transfer":407497,"images":11,"rasterBytes":234827,"lastResource":1287.300000011921,"js":1,"h1":true},
+          {"key":"ui/vite","round":4,"fcp":760,"lcp":760,"tag":"MAIN","asset":"","ttfb":80.70000004768372,"load":571.6000000238419,"transfer":407497,"images":11,"rasterBytes":234827,"lastResource":1321.4000000357628,"js":1,"h1":true},
+          {"key":"ui/vite","round":5,"fcp":716,"lcp":716,"tag":"MAIN","asset":"","ttfb":80.59999996423721,"load":558.8999999761581,"transfer":407497,"images":11,"rasterBytes":234827,"lastResource":1277.0999999642372,"js":1,"h1":true}
+        ]
+      }
+    },
+    "ui/router": {
+      "size": {
+        "total": 1043163,
+        "html": 150196,
+        "htmlGzip": 41400,
+        "js": 617621,
+        "jsGzip": 200900,
+        "css": 31637,
+        "cssGzip": 6824,
+        "cssHashes": [
+          "ac14fc3c511d"
+        ],
+        "files": 22,
+        "hasHeading": true,
+        "scriptTags": 7
+      },
+      "check": {
+        "key": "ui/router",
+        "visual": "2743766e4164",
+        "live": true,
+        "reused": true,
+        "h1": "Shadcn landing page",
+        "text": "dab6e86d67f1",
+        "theme": "dark",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 34.34375,
+          "y": 133,
+          "width": 343.296875,
+          "height": 104,
+          "top": 133,
+          "right": 377.640625,
+          "bottom": 237,
+          "left": 34.34375
+        },
+        "errors": [],
+        "scriptRequests": 6
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 900.6225,
+          "lcp": 900.6225,
+          "si": 900.6225,
+          "tbt": 0,
+          "cls": 0,
+          "transfer": 493570,
+          "requests": 20,
+          "jsRequests": 6,
+          "jsBody": 200900
+        },
+        "runs": [
+          {"key":"ui/router","round":1,"score":100,"fcp":900.5232000000001,"lcp":900.5232000000001,"si":900.5232000000001,"tbt":0,"cls":0,"transfer":493570,"requests":20,"jsRequests":6,"jsBody":200900,"warnings":[]},
+          {"key":"ui/router","round":2,"score":100,"fcp":900.6225,"lcp":900.6225,"si":900.6225,"tbt":0,"cls":0,"transfer":493570,"requests":20,"jsRequests":6,"jsBody":200900,"warnings":[]},
+          {"key":"ui/router","round":3,"score":100,"fcp":900.8161,"lcp":900.8161,"si":900.8161,"tbt":0,"cls":0,"transfer":493570,"requests":20,"jsRequests":6,"jsBody":200900,"warnings":[]},
+          {"key":"ui/router","round":4,"score":100,"fcp":900.482,"lcp":900.482,"si":900.482,"tbt":0,"cls":0,"transfer":493570,"requests":20,"jsRequests":6,"jsBody":200900,"warnings":[]},
+          {"key":"ui/router","round":5,"score":100,"fcp":900.7561000000001,"lcp":900.7561000000001,"si":1179.8405683679957,"tbt":0,"cls":0,"transfer":493570,"requests":20,"jsRequests":6,"jsBody":200900,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 416,
+          "lcp": 416,
+          "ttfb": 80.60000002384186,
+          "load": 1058.699999988079
+        },
+        "runs": [
+          {"key":"ui/router","round":1,"fcp":420,"lcp":420,"tag":"MAIN","asset":"","ttfb":80.59999996423721,"load":1055.3999999761581,"transfer":489813,"images":11,"rasterBytes":234827,"lastResource":1340,"js":6,"h1":true},
+          {"key":"ui/router","round":2,"fcp":428,"lcp":428,"tag":"MAIN","asset":"","ttfb":80.70000004768372,"load":1056.5,"transfer":489813,"images":11,"rasterBytes":234827,"lastResource":1354,"js":6,"h1":true},
+          {"key":"ui/router","round":3,"fcp":412,"lcp":412,"tag":"MAIN","asset":"","ttfb":80.60000002384186,"load":1061.8999999761581,"transfer":489813,"images":11,"rasterBytes":234827,"lastResource":1375.3999999761581,"js":6,"h1":true},
+          {"key":"ui/router","round":4,"fcp":416,"lcp":416,"tag":"MAIN","asset":"","ttfb":80.69999998807907,"load":1058.8999999761581,"transfer":489813,"images":11,"rasterBytes":234827,"lastResource":1375.5999999642372,"js":6,"h1":true},
+          {"key":"ui/router","round":5,"fcp":416,"lcp":416,"tag":"MAIN","asset":"","ttfb":80.5,"load":1058.699999988079,"transfer":489813,"images":11,"rasterBytes":234827,"lastResource":1390.8999999761581,"js":6,"h1":true}
+        ]
+      }
+    },
+    "ui/hydrate": {
+      "size": {
+        "total": 912275,
+        "html": 148261,
+        "htmlGzip": 40376,
+        "js": 490191,
+        "jsGzip": 159566,
+        "css": 31637,
+        "cssGzip": 6824,
+        "cssHashes": [
+          "ac14fc3c511d"
+        ],
+        "files": 16,
+        "hasHeading": true,
+        "scriptTags": 1
+      },
+      "check": {
+        "key": "ui/hydrate",
+        "visual": "2743766e4164",
+        "live": true,
+        "reused": true,
+        "h1": "Shadcn landing page",
+        "text": "dab6e86d67f1",
+        "theme": "dark",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 34.34375,
+          "y": 133,
+          "width": 343.296875,
+          "height": 104,
+          "top": 133,
+          "right": 377.640625,
+          "bottom": 237,
+          "left": 34.34375
+        },
+        "errors": [],
+        "scriptRequests": 1
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 900.5609999999999,
+          "lcp": 900.5609999999999,
+          "si": 1124.2763948670367,
+          "tbt": 0,
+          "cls": 0,
+          "transfer": 450188,
+          "requests": 15,
+          "jsRequests": 1,
+          "jsBody": 159566
+        },
+        "runs": [
+          {"key":"ui/hydrate","round":1,"score":100,"fcp":900.5609999999999,"lcp":900.5609999999999,"si":1124.2763948670367,"tbt":0,"cls":0,"transfer":450188,"requests":15,"jsRequests":1,"jsBody":159566,"warnings":[]},
+          {"key":"ui/hydrate","round":2,"score":100,"fcp":907.6659,"lcp":907.6659,"si":1127.5199263498848,"tbt":0,"cls":0,"transfer":450188,"requests":15,"jsRequests":1,"jsBody":159566,"warnings":[]},
+          {"key":"ui/hydrate","round":3,"score":100,"fcp":900.4480000000001,"lcp":900.4480000000001,"si":1130.876589861226,"tbt":0,"cls":0,"transfer":450188,"requests":15,"jsRequests":1,"jsBody":159566,"warnings":[]},
+          {"key":"ui/hydrate","round":4,"score":100,"fcp":900.6123,"lcp":900.6123,"si":1120.6172804956686,"tbt":0,"cls":0,"transfer":450188,"requests":15,"jsRequests":1,"jsBody":159566,"warnings":[]},
+          {"key":"ui/hydrate","round":5,"score":100,"fcp":900.5068000000001,"lcp":900.5068000000001,"si":1119.5864874677034,"tbt":0,"cls":0,"transfer":450188,"requests":15,"jsRequests":1,"jsBody":159566,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 316,
+          "lcp": 316,
+          "ttfb": 80.69999998807907,
+          "load": 1010.3000000119209
+        },
+        "runs": [
+          {"key":"ui/hydrate","round":1,"fcp":312,"lcp":312,"tag":"MAIN","asset":"","ttfb":80.59999996423721,"load":1002.0999999642372,"transfer":447455,"images":11,"rasterBytes":234827,"lastResource":1211,"js":1,"h1":true},
+          {"key":"ui/hydrate","round":2,"fcp":316,"lcp":316,"tag":"MAIN","asset":"","ttfb":80.69999998807907,"load":1010,"transfer":447455,"images":11,"rasterBytes":234827,"lastResource":1222.800000011921,"js":1,"h1":true},
+          {"key":"ui/hydrate","round":3,"fcp":328,"lcp":328,"tag":"MAIN","asset":"","ttfb":80.69999998807907,"load":1020,"transfer":447455,"images":11,"rasterBytes":234827,"lastResource":1233.300000011921,"js":1,"h1":true},
+          {"key":"ui/hydrate","round":4,"fcp":328,"lcp":328,"tag":"MAIN","asset":"","ttfb":80.70000004768372,"load":1012,"transfer":447455,"images":11,"rasterBytes":234827,"lastResource":1239.6000000238419,"js":1,"h1":true},
+          {"key":"ui/hydrate","round":5,"fcp":316,"lcp":316,"tag":"MAIN","asset":"","ttfb":80.60000002384186,"load":1010.3000000119209,"transfer":447455,"images":11,"rasterBytes":234827,"lastResource":1223.2000000476837,"js":1,"h1":true}
+        ]
+      }
+    },
+    "ui/zero": {
+      "size": {
+        "total": 422000,
+        "html": 148177,
+        "htmlGzip": 40334,
+        "js": 0,
+        "jsGzip": 0,
+        "css": 31637,
+        "cssGzip": 6824,
+        "cssHashes": [
+          "ac14fc3c511d"
+        ],
+        "files": 15,
+        "hasHeading": true,
+        "scriptTags": 0
+      },
+      "check": {
+        "key": "ui/zero",
+        "visual": "2743766e4164",
+        "live": false,
+        "reused": true,
+        "h1": "Shadcn landing page",
+        "text": "092b56cd78bc",
+        "theme": "dark",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 34.34375,
+          "y": 133,
+          "width": 343.296875,
+          "height": 104,
+          "top": 133,
+          "right": 377.640625,
+          "bottom": 237,
+          "left": 34.34375
+        },
+        "errors": [],
+        "scriptRequests": 0
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 907.3677,
+          "lcp": 907.3677,
+          "si": 907.3677,
+          "tbt": 0,
+          "cls": 0,
+          "transfer": 266086,
+          "requests": 13,
+          "jsRequests": 0,
+          "jsBody": 0
+        },
+        "runs": [
+          {"key":"ui/zero","round":1,"score":100,"fcp":911.4396999999999,"lcp":911.4396999999999,"si":911.4396999999999,"tbt":0,"cls":0,"transfer":266086,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"ui/zero","round":2,"score":100,"fcp":907.4537,"lcp":907.4537,"si":907.4537,"tbt":0,"cls":0,"transfer":266086,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"ui/zero","round":3,"score":100,"fcp":907.3677,"lcp":907.3677,"si":907.3677,"tbt":0,"cls":0,"transfer":266086,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"ui/zero","round":4,"score":100,"fcp":907.3603,"lcp":907.3603,"si":907.3603,"tbt":0,"cls":0,"transfer":266086,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"ui/zero","round":5,"score":100,"fcp":900.3822,"lcp":900.3822,"si":900.3822,"tbt":0,"cls":0,"transfer":266086,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 312,
+          "lcp": 312,
+          "ttfb": 80.69999998807907,
+          "load": 636.1999999880791
+        },
+        "runs": [
+          {"key":"ui/zero","round":1,"fcp":312,"lcp":312,"tag":"MAIN","asset":"","ttfb":80.69999998807907,"load":634.8999999761581,"transfer":263736,"images":10,"rasterBytes":210716,"lastResource":736.1000000238419,"js":0,"h1":true},
+          {"key":"ui/zero","round":2,"fcp":308,"lcp":308,"tag":"MAIN","asset":"","ttfb":80.59999996423721,"load":635.1999999880791,"transfer":263736,"images":10,"rasterBytes":210716,"lastResource":733.3999999761581,"js":0,"h1":true},
+          {"key":"ui/zero","round":3,"fcp":320,"lcp":320,"tag":"MAIN","asset":"","ttfb":81.39999997615814,"load":640.1999999880791,"transfer":263736,"images":10,"rasterBytes":210716,"lastResource":742.8000000119209,"js":0,"h1":true},
+          {"key":"ui/zero","round":4,"fcp":316,"lcp":316,"tag":"MAIN","asset":"","ttfb":80.90000003576279,"load":640,"transfer":263736,"images":10,"rasterBytes":210716,"lastResource":741.1999999880791,"js":0,"h1":true},
+          {"key":"ui/zero","round":5,"fcp":300,"lcp":300,"tag":"MAIN","asset":"","ttfb":80.39999997615814,"load":636.1999999880791,"transfer":263736,"images":10,"rasterBytes":210716,"lastResource":737.6999999880791,"js":0,"h1":true}
+        ]
+      }
+    },
+    "ui/router-static": {
+      "size": {
+        "total": 1040660,
+        "html": 147729,
+        "htmlGzip": 40214,
+        "js": 617585,
+        "jsGzip": 200922,
+        "css": 31637,
+        "cssGzip": 6824,
+        "cssHashes": [
+          "ac14fc3c511d"
+        ],
+        "files": 22,
+        "hasHeading": true,
+        "scriptTags": 0
+      },
+      "check": {
+        "key": "ui/router-static",
+        "visual": "2743766e4164",
+        "live": false,
+        "reused": true,
+        "h1": "Shadcn landing page",
+        "text": "092b56cd78bc",
+        "theme": "dark",
+        "broken": [],
+        "css": 1,
+        "rect": {
+          "x": 34.34375,
+          "y": 133,
+          "width": 343.296875,
+          "height": 104,
+          "top": 133,
+          "right": 377.640625,
+          "bottom": 237,
+          "left": 34.34375
+        },
+        "errors": [],
+        "scriptRequests": 0
+      },
+      "lighthouse": {
+        "median": {
+          "score": 100,
+          "fcp": 907.3732,
+          "lcp": 907.3732,
+          "si": 907.3732,
+          "tbt": 0,
+          "cls": 0,
+          "transfer": 265966,
+          "requests": 13,
+          "jsRequests": 0,
+          "jsBody": 0
+        },
+        "runs": [
+          {"key":"ui/router-static","round":1,"score":100,"fcp":907.3732,"lcp":907.3732,"si":907.3732,"tbt":0,"cls":0,"transfer":265966,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"ui/router-static","round":2,"score":100,"fcp":907.3949,"lcp":907.3949,"si":907.3949,"tbt":0,"cls":0,"transfer":265966,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"ui/router-static","round":3,"score":100,"fcp":900.3989999999999,"lcp":900.3989999999999,"si":900.3989999999999,"tbt":0,"cls":0,"transfer":265966,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"ui/router-static","round":4,"score":100,"fcp":900.5464999999999,"lcp":900.5464999999999,"si":900.5464999999999,"tbt":0,"cls":0,"transfer":265966,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]},
+          {"key":"ui/router-static","round":5,"score":100,"fcp":907.4567999999999,"lcp":907.4567999999999,"si":907.4567999999999,"tbt":0,"cls":0,"transfer":265966,"requests":13,"jsRequests":0,"jsBody":0,"warnings":[]}
+        ]
+      },
+      "paint": {
+        "median": {
+          "fcp": 328,
+          "lcp": 328,
+          "ttfb": 80.5,
+          "load": 636
+        },
+        "runs": [
+          {"key":"ui/router-static","round":1,"fcp":324,"lcp":324,"tag":"MAIN","asset":"","ttfb":80.5,"load":636,"transfer":263616,"images":10,"rasterBytes":210716,"lastResource":737.2000000476837,"js":0,"h1":true},
+          {"key":"ui/router-static","round":2,"fcp":328,"lcp":328,"tag":"MAIN","asset":"","ttfb":80.60000002384186,"load":634.6000000238419,"transfer":263616,"images":10,"rasterBytes":210716,"lastResource":733.5,"js":0,"h1":true},
+          {"key":"ui/router-static","round":3,"fcp":328,"lcp":328,"tag":"MAIN","asset":"","ttfb":80.5,"load":638.1999999880791,"transfer":263616,"images":10,"rasterBytes":210716,"lastResource":736.8000000119209,"js":0,"h1":true},
+          {"key":"ui/router-static","round":4,"fcp":348,"lcp":348,"tag":"MAIN","asset":"","ttfb":80.5,"load":637.8999999761581,"transfer":263616,"images":10,"rasterBytes":210716,"lastResource":739.3999999761581,"js":0,"h1":true},
+          {"key":"ui/router-static","round":5,"fcp":312,"lcp":312,"tag":"MAIN","asset":"","ttfb":80.69999998807907,"load":632.3999999761581,"transfer":263616,"images":10,"rasterBytes":210716,"lastResource":733.5,"js":0,"h1":true}
+        ]
+      }
+    }
+  }
+}

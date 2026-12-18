@@ -1,9 +1,3 @@
-import React from 'react'
-
-const c = () => {
-  return (
-    <div>c</div>
-  )
+export default function C() {
+  return <div>c</div>
 }
-
-export default c

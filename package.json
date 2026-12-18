@@ -1,7 +1,12 @@
 {
   "name": "vite-react-static",
-  "packageManager": "yarn@4.9.1",
-  "version": "0.1.2",
+  "version": "1.0.0",
+  "description": "Static generation for Vite + React with automatic hydration, zero application JS and responsive images.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "npm@10.9.7",
   "license": "MIT",
   "homepage": "https://github.com/jayzoou/vite-react-static",
   "repository": {
@@ -15,19 +20,28 @@
     "ssg",
     "ssr",
     "react",
-    "react-ssg"
+    "react-ssg",
+    "prerender",
+    "hydration",
+    "responsive-images"
   ],
   "scripts": {
-    "dev": "unbuild",
+    "dev": "unbuild --watch",
     "build": "unbuild",
-    "lint": "eslint ."
+    "typecheck": "tsc -b && npm run build && tsc -b examples/single-page examples/multiple-pages",
+    "lint": "eslint .",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "test:browser": "npm run build && node --test tests/browser.mjs tests/*.browser.mjs",
+    "test:package": "node --test tests/package.mjs",
+    "prepack": "npm run build 1>&2"
   },
   "sideEffects": false,
   "bin": {
     "vite-react-static": "bin/vite-react-static.js"
   },
   "files": [
-    "*.d.ts",
+    "README.zh-CN.md",
+    "LICENSE",
     "bin",
     "dist"
   ],
@@ -39,27 +53,60 @@
     "./node": {
       "import": "./dist/node.mjs",
       "require": "./dist/node.cjs"
+    },
+    "./plugin": {
+      "import": "./dist/plugin.mjs",
+      "require": "./dist/plugin.cjs"
     }
   },
   "main": "dist/index.cjs",
   "module": "dist/index.mjs",
   "dependencies": {
     "cac": "^6.7.14",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-router-dom": "^7.5.3"
+    "image-size": "^2.4.0",
+    "magic-string": "^0.30.21",
+    "parse5": "^7.3.0",
+    "postcss": "^8.5.35"
   },
   "devDependencies": {
-    "@eslint/js": "^9.22.0",
-    "eslint": "^9.22.0",
+    "@eslint/js": "^10.0.1",
+    "@oxc-project/types": "0.163.0",
+    "@types/node": "^22.20.5",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
-    "process": "^0.11.10",
-    "typescript": "~5.7.2",
+    "playwright-core": "1.65.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "typescript": "~5.9.3",
     "typescript-eslint": "^8.26.1",
     "unbuild": "^3.5.0",
-    "vite": "^6.3.1"
+    "vite": "^8.4.4"
   },
   "workspaces": [
     "examples/*"
-  ]
+  ],
+  "types": "./dist/index.d.ts",
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.5.3",
+    "vite": "^6.4.0 || ^7.0.0 || ^8.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react-router-dom": {
+      "optional": true
+    }
+  },
+  "overrides": {
+    "css-what": "8.1.0"
+  },
+  "optionalDependencies": {
+    "sharp": "0.35.6"
+  }
 }

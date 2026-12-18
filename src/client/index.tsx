@@ -1,81 +1,45 @@
 import React from 'react'
-import type { ReactNode } from 'react'
+import type { ComponentType } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
-import { createBrowserRouter, RouterProvider, createStaticRouter, StaticRouterProvider } from 'react-router-dom'
-import { ViteReactStaticClientOptions, ViteReactStaticClientResource } from '../types'
+import { createBrowserRouter, RouterProvider, createStaticHandler, createStaticRouter, StaticRouterProvider } from 'react-router-dom'
+import type { LegacyRoot, ViteReactStaticClientOptions, ViteReactStaticClientResource } from '../types'
 
+// Compatibility for 0.x consumers of the CLI. The plugin has no client runtime.
 export function viteReactStatic(
-  resource: ReactNode | ViteReactStaticClientResource,
-  options?: ViteReactStaticClientOptions,
+  resource: ComponentType | ViteReactStaticClientResource,
+  { rootContainerId = 'root' }: ViteReactStaticClientOptions = {},
 ) {
-  const hasRoutes = typeof resource === 'object' && resource.routes
-
-  const {
-    transformState,
-    registerComponents = true,
-    useHead = true,
-    rootContainerId = 'root',
-  } = options ?? {}
-
-  function creatRoot(routePath = '/') {
-    if (!hasRoutes) {
-      return {
-        App: resource,
-        routes: undefined,
-        rootContainerId, 
+  function createApp(path = '/'): LegacyRoot {
+    if (!('routes' in resource)) return { App: resource, rootContainerId }
+    const { routes, basename = '/' } = resource
+    if (import.meta.env.SSR) {
+      const handler = createStaticHandler(routes, { basename })
+      async function App() {
+        const url = new URL('https://localhost')
+        url.pathname = basename.replace(/\/$/, '') + path
+        const context = await handler.query(new Request(url))
+        if (context instanceof Response) throw new Error(`Unexpected response ${context.status} for ${path}`)
+        if (context.errors) throw Object.values(context.errors)[0]
+        if (context.statusCode < 200 || context.statusCode >= 300)
+          throw new Error(`Unexpected response ${context.statusCode} for ${path}`)
+        const router = createStaticRouter(handler.dataRoutes, context)
+        return <StaticRouterProvider router={router} context={context} />
       }
+      return { App, routes, rootContainerId }
     }
-
-    const { routes } = resource
-    const router = import.meta.env.SSR ? createStaticRouter(routes, {
-      location: routePath,
-      basename: '/',
-      matches: [],
-    }) : createBrowserRouter(routes, {
-      basename: '/',
-    })
-
-    const App = () => {
-      return (
-        import.meta.env.SSR ? <StaticRouterProvider router={router} context={{
-          location: routePath,
-          basename: '/',
-          matches: [],
-        }} /> : 
-        <RouterProvider router={router} />
-     )
-    }
-
-    return {
-      App,
-      routes,
-      rootContainerId,
-    }
+    const router = createBrowserRouter(routes, { basename })
+    return { App: () => <RouterProvider router={router} />, routes, rootContainerId }
   }
 
-  if(!import.meta.env.SSR) {
-    (async () => {
-      const { App } = await creatRoot()
-
-      const isSSG = document.querySelector('[data-server-rendered=true]') !== null
-
-      if(import.meta.env.DEV || !isSSG) { 
-        createRoot(
-          document.getElementById(rootContainerId)!,
-        ).render(
-          <React.StrictMode>
-            <App />
-          </React.StrictMode>,
-        )
-      } else {
-        const app = <App />
-        hydrateRoot(
-          document.getElementById(rootContainerId)!,
-          app
-        )
-      }
-    })()
+  if (!import.meta.env.SSR) {
+    const container = document.getElementById(rootContainerId)
+    if (!container) throw new Error(`Missing #${rootContainerId} in index.html`)
+    const { App } = createApp()
+    if (container.hasAttribute('data-vrs') || container.dataset.serverRendered === 'true')
+      hydrateRoot(container, <App />)
+    else
+      createRoot(container).render(<React.StrictMode><App /></React.StrictMode>)
   }
 
-  return creatRoot
+  return createApp
 }
