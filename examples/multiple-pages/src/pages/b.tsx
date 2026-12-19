@@ -1,3 +1,9 @@
-export default function B() {
-  return <div>b</div>
+import React from 'react'
+
+const b = () => {
+  return (
+    <div>b</div>
+  )
 }
+
+export default b

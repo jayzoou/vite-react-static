@@ -1,65 +1,144 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises'
-import { dirname, join, posix, relative, resolve } from 'node:path'
-import { createElement } from 'react'
-import { resolveConfig, build as viteBuild } from 'vite'
-import type { InlineConfig } from 'vite'
-import type { LegacyRoot } from '../types'
-import { prepareTemplate, renderDocument } from '../plugin/html'
-import { renderTree, withServer } from '../plugin/render'
+import process from 'process'
+import fs from 'fs/promises'
+import { isAbsolute, join, parse } from 'path'
+import { mergeConfig, resolveConfig, build as viteBuild } from 'vite'
+import { renderReactNode, renderHTML } from './reader'
 
-export interface StaticOptions {
-  base?: string
-  mode?: string
-  entry?: string
-  script?: 'sync' | 'defer' | 'async'
-}
 
-function staticPaths(routes: LegacyRoot['routes']) {
-  if (!routes) return ['/']
-  const paths = new Set<string>()
-  function visit(nodes: NonNullable<typeof routes>, parent: string) {
-    for (const { path, index, children } of nodes) {
-      if (path && /[:*?]/.test(path)) continue
-      if (path?.split(/[\\/]/).includes('..')) throw new Error(`Invalid route path: ${path}`)
-      const url = posix.resolve(parent, path ?? '')
-      if (path !== undefined || index) paths.add(url)
-      if (children) visit(children, url)
-    }
-  }
-  visit(routes, '/')
-  return [...paths]
-}
+export async function build(staticOptions: any, viteConfig = {}) {
+  console.log('Building the project...', staticOptions)
+  console.log('Vite config:', viteConfig)
+  const cwd = process.cwd()
+  const nodeEnv = process.env.NODE_ENV || 'production'
+  const mode = process.env.MODE || staticOptions.mode || nodeEnv
+  const config = await resolveConfig(viteConfig, 'build', mode, nodeEnv)
+  const root = config.root || cwd
+  const outDir = config.build.outDir || 'dist'
+  const out = isAbsolute(outDir) ? outDir : join(root, outDir)
+  const mergedOptions = Object.assign({}, config.staticOptions || {}, staticOptions)
+  const { 
+    script = 'sync',
+    format = 'esm',
+    entry = await detectEntry(cwd),
+    base
+   } = mergedOptions
+  console.log('Resolved Vite config:', mergedOptions)
 
-/** Compatibility build for applications exporting the 0.x createRoot factory. */
-export async function build(options: StaticOptions = {}, viteConfig: InlineConfig = {}) {
-  const initial = { ...viteConfig, mode: options.mode ?? viteConfig.mode ?? 'production' }
-  const config = await resolveConfig(initial, 'build', initial.mode, 'production')
-  const defaults = (config as { staticOptions?: StaticOptions }).staticOptions
-  const { entry, script, base } = { ...defaults, ...options }
-  const root = config.root
-  const out = resolve(root, config.build.outDir)
-  const src = entry ?? prepareTemplate(await readFile(join(root, 'index.html'), 'utf8'), true).src
-  await viteBuild({ ...initial, base: base ?? config.base })
-  const html = await readFile(join(out, 'index.html'), 'utf8')
-  const template = script === 'defer' || script === 'async'
-    ? html.replaceAll('<script type="module"', `<script type="module" ${script}`)
-    : html
-
-  await withServer({ ...config, base: base ?? config.base }, resolve(root, src.replace(/^\//, '')), null, async url => {
-    const { createRoot } = await import(url) as { createRoot: (path?: string) => LegacyRoot }
-    if (typeof createRoot !== 'function') throw new Error('Expected an exported createRoot factory in the legacy entry.')
-    const paths = staticPaths(createRoot().routes)
-    if (!paths.length) throw new Error('No static routes to generate.')
-    for (const path of paths) {
-      const file = join(out, path, 'index.html')
-      if (relative(out, file).startsWith('..')) throw new Error(`Invalid output path: ${path}`)
-      const { App, rootContainerId } = createRoot(path)
-      const markup = await renderTree(createElement(App))
-      const relativePrefix = (base ?? config.base) === './' || base === ''
-        ? '../'.repeat(path.split('/').filter(Boolean).length) : undefined
-      const result = renderDocument(template, markup, rootContainerId, { hydrate: true, relativePrefix })
-      await mkdir(dirname(file), { recursive: true })
-      await writeFile(file, result)
-    }
+  // build the client
+  await viteBuild(mergeConfig(viteConfig, {
+    base,
+    mode,
+    build: {
+      emptyOutDir: true,
+      ssrManifest: true,
+      rollupOptions: {
+        input: {
+          app: join(root, './index.html'),
+        }
+      },
+    },
+  })).catch((err) => {
+    console.error('Build failed:', err)
+    process.exit(1)
   })
+ 
+  const ssgOutTempFolder = join(root, '.vite-static-temp')
+  const ssgOut = join(ssgOutTempFolder, Math.random().toString(36).substring(2, 12))
+  const ssrEntry = await join(root, entry)
+  console.log('ssrEntry', ssrEntry)
+
+  // build the server entry
+  await viteBuild(mergeConfig(viteConfig, {
+    base,
+    build: {
+      ssr: ssrEntry,
+      outDir: ssgOut,
+      emptyOutDir: true,
+      minify: false,
+      cssCodeSplit: false,
+      rollupOptions: {
+        output: format === 'esm'
+          ? {
+              entryFileNames: '[name].mjs',
+              format: 'esm',
+            }
+          : {
+              entryFileNames: '[name].cjs',
+              format: 'cjs',
+            },
+      },
+    },
+    mode: config.mode,
+    ssr: {
+      noExternal: ['vite-react-static'],
+    },
+  })).catch(e => {
+    console.log(e, 'ee')
+  })
+
+  const prefix = (format === 'esm' && process.platform === 'win32') ? 'file://' : ''
+  const ext = format === 'esm' ? '.mjs' : '.cjs'
+
+  let indexHTML = await fs.readFile(join(out, 'index.html'), 'utf-8')
+  indexHTML = rewriteScripts(indexHTML, script)
+
+  const serverEntry = prefix + join(ssgOut, parse(ssrEntry).name + ext).replace(/\\/g, '/')
+
+  const { createRoot } = await import(serverEntry)
+  const { routes } = createRoot()
+  const routesPaths = routesToPaths(routes)
+
+  for (const route of routesPaths) {
+    const routeOut = join(out, route)
+    const { App, rootContainerId } = createRoot(route)
+    const appHTML = await renderReactNode({
+      ReactNode: App
+    })
+
+    const renderedHTML = await renderHTML({
+      rootContainerId,
+      indexHTML,
+      appHTML,
+    })
+    if(route !== '/') {
+      await fs.mkdir(routeOut, { recursive: true }) 
+    }
+    await fs.writeFile(join(routeOut, 'index.html'), renderedHTML, 'utf-8')
+  }
+
+  await fs.rm(ssgOutTempFolder, { recursive: true, force: true })
+}
+
+
+async function detectEntry(root: string) {
+  // pick the first script tag of type module as the entry
+  // eslint-disable-next-line regexp/no-super-linear-backtracking
+  const scriptSrcReg = /<script.*?src=["'](.+?)["'](?!<).*>\s*<\/script>/gi
+  const html = await fs.readFile(join(root, 'index.html'), 'utf-8')
+  const scripts = [...html.matchAll(scriptSrcReg)]
+  const [, entry] = scripts.find((matchResult) => {
+    const [script] = matchResult
+    const [, scriptType] = script.match(/.*\stype=(?:'|")?([^>'"\s]+)/i) || []
+    return scriptType === 'module'
+  }) || []
+  return entry || 'src/main.ts'
+}
+
+function routesToPaths(routes?: any) {
+  if(!routes) return ['/']
+
+  return routes.map((route: any) => {
+    const { path, children } = route
+    if (children) {
+      return [path, ...routesToPaths(children)]
+    }
+    return path
+  })
+    .flat()
+}
+
+function rewriteScripts(indexHTML: string, mode?: string) {
+  if (!mode || mode === 'sync')
+    return indexHTML
+  return indexHTML.replace(/<script type="module" /g, `<script type="module" ${mode} `)
 }
